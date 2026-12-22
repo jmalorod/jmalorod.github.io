@@ -238,7 +238,6 @@ plugin://script.module.horus?action=play&id=5ebe5eb38826778ef5886970da6dd71ee230
 plugin://script.module.horus?action=play&id=7c70de720d1008242bdcf0cf11dde2475946b4b1
 
 # ----- Sacados de magellan
-#EXTGRP: group-title="NO ACESTREAM"
 #EXTINF:-1 tvg-id="Sky Sports La Liga" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Sky_Sports_2025.svg/500px-Sky_Sports_2025.svg.png" group-title="NO ACESTREAM",Sky Sports La Liga
 http://45.171.64.30:2000/play/a08m/index.m3u8
 #EXTINF:-1 tvg-id="Sky Sports La Liga" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Sky_Sports_2025.svg/500px-Sky_Sports_2025.svg.png" group-title="NO ACESTREAM",Sky Sports La Liga
